@@ -23,6 +23,7 @@
         17  // MOUSE layer: MB4
         18  // MOUSE layer: MB1
         19  // MOUSE layer: MB3
+        37  // LEFT_CONTROL: keep MOUSE layer active while Ctrl is held
     >;
 };
 
